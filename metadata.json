@@ -1,0 +1,6 @@
+{
+  "name": "Manila Rail Live",
+  "description": "Responsive Vite and Tailwind web app for location-first community rail reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
